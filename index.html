@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pammie 💜</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;500;600;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #2d0a4e, #6a1b9a, #9c27b0, #ce93d8);
+      color: white;
+      overflow-x: hidden;
+      min-height: 100vh;
+      padding: 40px 20px;
+    }
+
+    /* HERO */
+    .hero {
+      text-align: center;
+      padding: 40px 20px 30px;
+      animation: fadeIn 2s ease;
+    }
+
+    h1 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 4rem;
+      margin-bottom: 10px;
+      text-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    /* CARD */
+    .card {
+      margin: 30px auto;
+      max-width: 800px;
+      padding: 35px 30px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 20px;
+      backdrop-filter: blur(15px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+      animation: slideUp 1.5s ease;
+      width: 100%;
+    }
+
+    /* GALLERY */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 260px;
+      object-fit: contain;
+      background: rgba(255, 255, 255, 0.08);
+      padding: 10px;
+      border-radius: 15px;
+      transition: 0.4s ease;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .gallery img:hover {
+      transform: scale(1.06);
+      filter: brightness(1.1);
+    }
+
+    /* BIRTHDAY WISH TEXT */
+    .wish-text {
+      font-size: 1.1rem;
+      line-height: 2;
+      text-align: center;
+      color: #f5e6ff;
+    }
+
+    .wish-text p {
+      margin-bottom: 20px;
+    }
+
+    .wish-text .highlight {
+      color: #ffd6ff;
+      font-weight: 600;
+    }
+
+    .wish-text .emoji-big {
+      font-size: 2rem;
+      display: block;
+      margin: 15px 0;
+    }
+
+    /* SONG PLAYER */
+    .song-player {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 60px;
+      padding: 24px 20px;
+      border: 1px solid rgba(255, 215, 255, 0.3);
+      backdrop-filter: blur(6px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+      margin: 0 auto;
+      max-width: 550px;
+    }
+
+    .song-player iframe {
+      width: 100%;
+      max-width: 480px;
+      height: 80px;
+      border-radius: 40px;
+      border: none;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+      background: rgba(0, 0, 0, 0.2);
+    }
+
+    .song-label {
+      font-size: 1rem;
+      font-weight: 300;
+      letter-spacing: 1px;
+      color: #f3d9ff;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .song-label i {
+      font-size: 1.6rem;
+      color: #ffb3ff;
+      filter: drop-shadow(0 0 8px #d580ff);
+    }
+
+    /* FLOWERS */
+    .flower {
+      position: fixed;
+      top: -50px;
+      font-size: 20px;
+      pointer-events: none;
+      z-index: 9999;
+      animation: fall linear forwards;
+      opacity: 0.9;
+      filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.4));
+    }
+
+    @keyframes fall {
+      0% { transform: translateY(-50px) translateX(0) rotate(0deg); opacity: 0; }
+      10% { opacity: 1; }
+      50% { transform: translateY(50vh) translateX(40px) rotate(180deg); }
+      100% { transform: translateY(110vh) translateX(-40px) rotate(360deg); opacity: 0; }
+    }
+
+    @keyframes fadeIn { 
+      from { opacity: 0; } 
+      to { opacity: 1; } 
+    }
+
+    @keyframes slideUp { 
+      from { transform: translateY(50px); opacity: 0; } 
+      to { transform: translateY(0); opacity: 1; } 
+    }
+
+    /* MOBILE */
+    @media (max-width: 768px) {
+      h1 { font-size: 2.8rem; }
+      .song-player iframe { height: 70px; }
+      .wish-text { font-size: 1rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <div class="hero">
+    <h1>Happy Birthday My Love 💜</h1>
+  </div>
+
+  <!-- BIRTHDAY WISHES -->
+  <div class="card">
+    <div class="wish-text">
+      <p>
+        <span class="highlight">Happy Birthday, Pammie!</span> 🎉<br>
+        Today is all about you the beautiful soul who brings so much light and warmth into the world.
+      </p>
+
+      <p>
+        You are a blessing to everyone who knows you. Your kindness, your strength, and your beautiful heart make this world a better place. Never forget how truly special you are. 💜
+      </p>
+
+      <p>
+        As you step into this new year of life, I pray that you find joy in every moment, peace in every challenge, and love in every corner of your journey.
+      </p>
+
+      <p>
+        May your days be filled with laughter, your heart with happiness, and your life with everything you've ever dreamed of. You deserve it all and so much more. 🌸
+      </p>
+
+      <p>
+        <span class="highlight">You are deeply loved.</span> Not just today, but every single day. I'm so grateful for you, and I'll always be here to celebrate you, support you, and love you. 💜
+      </p>
+
+      <span class="emoji-big">🌷 🌺 💜 🌺 🌷</span>
+    </div>
+  </div>
+  <script>
+    // floating flowers
+    function createFlower() {
+      const flower = document.createElement("div");
+      flower.classList.add("flower");
+
+      const f = ["🌸", "🌺", "🌷", "💐", "🌼"];
+      flower.innerHTML = f[Math.floor(Math.random() * f.length)];
+
+      flower.style.left = Math.random() * 100 + "vw";
+      flower.style.fontSize = (15 + Math.random() * 25) + "px";
+      flower.style.animationDuration = (5 + Math.random() * 5) + "s";
+
+      document.body.appendChild(flower);
+
+      setTimeout(() => flower.remove(), 10000);
+    }
+
+    setInterval(createFlower, 300);
+  </script>
+
+</body>
+</html>
